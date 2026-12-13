@@ -1,0 +1,25 @@
+{
+  "name": "Dino Egg Hatch",
+  "slug": "dino-egg-hatch",
+  "packageName": "com.tinkercraft.dinoegghatch",
+  "version": "1.0.0",
+  "category": "games",
+  "price": "1.99",
+  "icon": "\ud83e\udd5a",
+  "iconImage": "icon.png",
+  "description": "Co-op prehistoric egg hatching game where players take turns rubbing their screens to keep a mystery dino egg warm until a unique baby dinosaur hatches. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "dino-egg-hatch.apk",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee"
+}
